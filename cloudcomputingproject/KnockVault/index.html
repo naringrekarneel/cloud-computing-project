@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KnockVault - Cloud-Based File Storage Website hosted on AWS S3">
+    <title>KnockVault</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">☁️ KnockVault</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#files">My Files</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h2>Your Files, Accessible Anywhere.</h2>
+            <p>Welcome to KnockVault. Seamlessly view and download documents directly from the cloud using the power of AWS S3 static hosting.</p>
+            <a href="#files" class="btn btn-primary">Browse Files</a>
+        </div>
+    </header>
+
+    <!-- File Explorer Section -->
+    <section id="files" class="file-section">
+        <div class="section-title">
+            <h2>Cloud Storage Repository</h2>
+            <p>Select a category to view and download files.</p>
+        </div>
+
+        <!-- System Message -->
+        <div class="alert-box">
+            <strong>Note:</strong> Since this vault utilizes a serverless static architecture, direct file uploads are not supported. This system serves as a highly-available document retrieval portal.
+        </div>
+
+        <div class="category-container">
+            <!-- PDF Files -->
+            <div class="category-block">
+                <h3>📕 PDF Documents</h3>
+                <div class="card-grid">
+                    <div class="file-card">
+                        <div class="card-icon pdf-icon">PDF</div>
+                        <div class="card-info">
+                            <h4>EDITING GUIDE.pdf</h4>
+                            <p>55 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="EDITING%20GUIDE.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View PDF</a>
+                            <a href="EDITING%20GUIDE.pdf" class="btn btn-action" download>Download</a>
+                        </div>
+                    </div>
+                    <div class="file-card">
+                        <div class="card-icon pdf-icon">PDF</div>
+                        <div class="card-info">
+                            <h4>GAME GUIDE.pdf</h4>
+                            <p>57 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="GAME%20GUIDE.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View PDF</a>
+                            <a href="GAME%20GUIDE.pdf" class="btn btn-action" download>Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Files -->
+            <div class="category-block">
+                <h3>🖼️ Images</h3>
+                <div class="card-grid">
+                    <div class="file-card">
+                        <div class="card-icon img-icon">IMG</div>
+                        <div class="card-info">
+                            <h4>Minecraft aesthetic _3.jpeg</h4>
+                            <p>146 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="Minecraft%20aesthetic%20_3.jpeg" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Open Image</a>
+                            <a href="Minecraft%20aesthetic%20_3.jpeg" class="btn btn-action" download>Download</a>
+                        </div>
+                    </div>
+                    <div class="file-card">
+                        <div class="card-icon img-icon">IMG</div>
+                        <div class="card-info">
+                            <h4>SCENERY.jpeg</h4>
+                            <p>265 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="SCENERY.jpeg" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Open Image</a>
+                            <a href="SCENERY.jpeg" class="btn btn-action" download>Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Documents (DOCX) -->
+            <div class="category-block">
+                <h3>📝 Word Documents</h3>
+                <div class="card-grid">
+                    <div class="file-card">
+                        <div class="card-icon docx-icon">DOCX</div>
+                        <div class="card-info">
+                            <h4>EDITING GUIDE.docx</h4>
+                            <p>17 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="EDITING%20GUIDE.docx" class="btn btn-action btn-full" download>Download DOCX</a>
+                        </div>
+                    </div>
+                    <div class="file-card">
+                        <div class="card-icon docx-icon">DOCX</div>
+                        <div class="card-info">
+                            <h4>GAME GUIDE.docx</h4>
+                            <p>17 KB • Uploaded Today</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="GAME%20GUIDE.docx" class="btn btn-action btn-full" download>Download DOCX</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>About KnockVault</h2>
+            <p>KnockVault is an academic demonstration of modern cloud computing principles. It explores the practical application of utilizing Amazon Simple Storage Service (S3) to host a static website while simultaneously serving as an object storage repository for diverse file formats.</p>
+            <p>Designed to be lightweight, fast, and scalable, this system decouples the need for traditional hosting solutions, promoting a more stable and cost-effective cloud architectural paradigm.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Information</h2>
+        <p>If you have any questions regarding the CloudVault architecture or implementation details, please don't hesitate to reach out.</p>
+        <div class="contact-box">
+            <p><strong>Email:</strong> admin@knockvault.com</p>
+            <p><strong>Project:</strong> Cloud Computing Mini Project</p>
+            <p><strong>Platform:</strong> Amazon Web Services (AWS)</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 KnockVault. Built using HTML, CSS, and AWS S3.</p>
+    </footer>
+</body>
+</html>
